@@ -9,6 +9,10 @@
 
 **A beautiful, local system monitor with a liquid-glass dashboard — for Linux & Windows.**
 
+<p dir="rtl">
+  <b>نسخه فارسی:</b> سیستم‌مانیتور یک داشبورد محلی و красив برای مانیتورینگ سیستم است (لینوکس و ویندوز)؛ با رابط شیشه‌ای (Liquid Glass)، نمایش زنده CPU، رم، دیسک، شبکه، GPU و باتری، هشدارها، نوتیفیکیشن دسکتاپ و اتصال به ربات تلگرام/بله. همه‌چیز به‌صورت محلی روی <code>127.0.0.1</code> اجرا می‌شود.
+</p>
+
 <p>
   <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-5A9CE8?style=for-the-badge" />
   <img alt="Platform" src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows-6FE3C6?style=for-the-badge" />
