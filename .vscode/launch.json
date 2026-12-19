@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run desktop app (window)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/launch-app.mjs",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PORT": "3131" }
+    },
+    {
+      "name": "Run server only",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/index.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PORT": "3131" }
+    }
+  ]
+}
